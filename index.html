@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Konter Rara — Jual Pulsa & Paket Data</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Konter <strong>Rara</strong></div>
+      <nav class="nav">
+        <input id="search" type="search" placeholder="Cari produk (contoh: telkomsel, 10k)" />
+        <button id="btn-clear-search" class="btn-ghost">Reset</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="catalog">
+      <h1>Produk</h1>
+      <p class="muted">Pulsa, paket data, token listrik — contoh produk siap jual.</p>
+
+      <div id="product-list" class="product-grid">
+        <!-- diisi oleh script.js -->
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Keranjang</h2>
+      <div id="cart-items" class="cart-items">Keranjang kosong.</div>
+
+      <div class="summary">
+        <div class="row"><span>Subtotal</span><strong id="subtotal">Rp 0</strong></div>
+        <div class="row"><span>Biaya</span><strong id="fee">Rp 0</strong></div>
+        <div class="row total"><span>Total</span><strong id="total">Rp 0</strong></div>
+      </div>
+
+      <div class="actions">
+        <button id="btn-clear" class="btn-ghost">Kosongkan</button>
+        <button id="btn-whatsapp" class="btn-primary" title="Pesan lewat WhatsApp">Order via WhatsApp</button>
+      </div>
+
+      <details class="accordion">
+        <summary>Form pelanggan (opsional)</summary>
+        <div class="form">
+          <input id="cust-name" placeholder="Nama pelanggan" />
+          <input id="cust-phone" placeholder="Nomor tujuan (contoh: 08123456789)" />
+          <textarea id="cust-note" placeholder="Catatan (contoh: jam pengiriman)"></textarea>
+        </div>
+      </details>
+
+      <div id="message" class="message"></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> Konter Rara — Prototype</div>
+      <div class="muted">Demo: tidak terhubung ke operator nyata</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
